@@ -5,7 +5,7 @@ import { AuthController } from './auth.controller.js';
 
 @Module({
   imports: [
-    JwtModule.register({})
+    JwtModule.register({ global: true })
   ],
   controllers: [AuthController],
   providers: [AuthService],
